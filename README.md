@@ -69,7 +69,7 @@
 
 ## 📫 Reach Me
 
-- 🔗 [LinkedIn](https://linkedin.com/in/aliumarz)
+- Why would you?
 
 ---
 
