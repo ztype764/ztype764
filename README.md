@@ -1,12 +1,12 @@
 # 👋 Z in!
 
-> 10,000x dev grinding through code, circuits, and communication systems.
+> 0.1x dev grinding through code, circuits, and communication systems.
 
 ---
 
 ## 🧠 About Me
 - 💻 Currently focused on **Java + Spring Boot (100%)**
-- 🌐 Basic frontend skills: **HTML, CSS, React.js**
+- 🌐 🤏Some frontend skills: **HTML, CSS, React.js**
 - ⚡ Experience with:
   - **Web apps (MERN, REST APIs)**
   - **Realtime systems (WebSockets, RTC)**
@@ -14,6 +14,7 @@
   - ESP32 / ESP8266 (Arduino)
   - RP2040
   - STM32
+  - AI(Neural networks, Transformers, Tokenizers)
 
 ---
 
@@ -68,14 +69,7 @@
 
 ## 📫 Reach Me
 
-- 💼 Actively looking for opportunities (yes, seriously)
 - 🔗 [LinkedIn](https://linkedin.com/in/aliumarz)
 
 ---
 
-## ⚡ Fun Note
-
-> Some people write clean code.  
-> I write code, then **refactor it until it confesses its sins.**
-
----
