@@ -20,18 +20,14 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ztype764&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ztype764&theme=tokyonight" />
-</p>
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ztype764&theme=default&show_icons=true&hide_border=true&count_private=true)
+  ![GitHub Stats](https://streak-stats.demolab.com?user=ztype764&theme=default&hide_border=true)
 
 ---
 
 ## 📈 Most Used Languages
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ztype764&layout=compact&theme=tokyonight" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=ztype764&theme=default&show_icons=true&hide_border=true&layout=compact)
 
 ---
 
